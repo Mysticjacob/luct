@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "LimkokwingProspectusApp",
+    "slug": "luct-prospectus-2024",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "luctprospectusapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.selekane.luctprospectus"
+    },
+    "android": {
+      "package": "com.selekane.luctprospectus",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#000000"
+      },
+      "permissions": ["INTERNET", "ACCESS_NETWORK_STATE"]
+    },
+    "web": {
+      "output": "static",
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router"],
+    "extra": {
+      "eas": {
+        "projectId": "d867b132-52d6-45eb-b029-a337132c042f"
+      }
+    }
+  }
+}
